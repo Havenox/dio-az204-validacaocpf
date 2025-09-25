@@ -1,0 +1,51 @@
+# Build e binários
+bin/
+obj/
+out/
+Debug/
+Release/
+x64/
+x86/
+*.exe
+*.dll
+*.pdb
+*.cache
+*.log
+
+# VS Code / Visual Studio
+.vscode/
+.vs/
+
+# Configs de usuário
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+
+# Dependências locais
+node_modules/
+packages/
+
+# Arquivos de sistema
+Thumbs.db
+.DS_Store
+
+# Azure Functions
+.local.settings.json
+*.azurefunctions/
+*.functionsproj.user
+
+# Variáveis de ambiente e secrets
+.env
+.env.*
+secrets.json
+
+# Testes e relatórios
+TestResults/
+*.coverage
+*.coveragexml
+
+# Outros temporários
+*.swp
+*.tmp
+*.bak
